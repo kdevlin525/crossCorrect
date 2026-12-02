@@ -1,5 +1,5 @@
 # Code to reproduce the results and figures in submitted manuscript Devlin and Lohman, 202X 
-**"Combinations of co- and cross-polarized SAR observations to improve InSAR time series for agricultural areas in the San Joaquin Valley, CA"** by K. Devlin and R. Lohman. Submitted to EGU's *Earth Observation* on <mark>month day</mark>, 2026.
+**"Combinations of co- and cross-polarized SAR observations to improve InSAR time series for agricultural areas in the San Joaquin Valley, CA"** by K. Devlin and R. Lohman. Submitted to EGU's *Earth Observation* on Dec 02, 2026.
 
 This study develops an empirical correction to mitigate the influence of crops on InSAR time series secular rates using both co- and cross-polarized Sentinel-1 imagery.
 <br><br>
@@ -37,5 +37,6 @@ Calculate phase bias for VV and VH polarizations (Eq. 2) and average VV-VH phase
 ## Recreate figures
 
 All figures found in the paper can be found in `\figures-code`. Figure numbers are included in the filename.
-
-### Distribution Statement A. Approved for Public Release. Distribution is Unlimited ###
+<br><br>
+---
+Distribution Statement A. Approved for Public Release. Distribution is Unlimited
